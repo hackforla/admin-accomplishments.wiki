@@ -17,7 +17,7 @@ We need to write brief summaries of project accomplishments for each year of the
    - clearly articulated achievements that funders would care about
    -  list partners if available
 - Find and review all previous onesheets
-   - [ ] Find all the one sheets (check Project's Google Drive resource 1.03) and link the folder to resource 1.04.03
+   - [ ] Find all the one sheets (check Project's Google Drive resource 1.03) and link the folder to resource 1.04.03.  If there are multiple folders, create 1.04.03.01, 1.04.03.02, etc. indented under 1.04.03)
    - [ ] Review all previous project onesheet drafts under 1.04 (including edit history)
 - Search the project's repo for any accomplishment issues, add any links you find to a comment
   - [ ] Go to the project repo issue tab (resource 1.05)
