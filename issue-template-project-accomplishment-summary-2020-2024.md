@@ -11,7 +11,7 @@
 We need to write brief summaries of project accomplishments for each year of the project's life, to go on the website's accomplishments page.
 
 ### Action Items
-- Review the accomplishments on resource 1.02 to see how they are worded, and note the following: Accomplishments on the Hack for LA website are:
+- [ ] Review the accomplishments on resource 1.02 to see how they are worded, and note the following: Accomplishments on the Hack for LA website are:
    - readable even if you don't know anything about the project
    - short
    - clearly articulated achievements that funders would care about
